@@ -1,4 +1,4 @@
-# Online Python Programlama Dili Kursu - 16 Mart 2027
+# Online Python Programlama Dili-Yapay Zeka Destekli Kursu- 16 Mart 2027
 
 + Kurs [`C ve Sistem Programcıları Derneği`](http://www.csystem.org/) tarafından __"Sistem Bilgisayar"__ iş birliği ile düzenlenmektedir.
 + Kurs __16 Mart 2027__ tarihinde başlayacaktır.
