@@ -1,4 +1,4 @@
-## Online Python Programlama Dili-Yapay Zeka Destekli Kursu - Genel Tanıtım
+## Online Python Programlama Dili Kursu (Yapay Zeka Destekli) - Genel Tanıtım
 + Bu kurs [C ve Sistem Programcıları Derneği](http://www.csystem.org/) tarafından Sistem Bilgisayar işbirliği ile düzenlenmektedir. Kurs __16 Mart 2027__ tarihinde başlayacaktır.
 
 + Python genel amaçlı, nesne yönelimli, fonksiyonel özellikleri olan, çok modelli ve nispeten kolay öğrenilebilen bir programlama dilidir. Özellikle veri analizinde ve çözümlenmesinde, yapay zeka ve makine öğrenmesinde tercih edilmektedir. Bu özellikleri nedeniyle Python Programlama Dilinin popülaritesi özellikle son yıllarda oldukça artmıştır.
