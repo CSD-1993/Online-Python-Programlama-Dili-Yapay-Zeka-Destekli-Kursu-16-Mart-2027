@@ -1,4 +1,4 @@
-# Online Python Programlama Dili-Yapay Zeka Destekli Kursu (160 saat)
+# Online Python Programlama Dili Kursu (Yapay Zeka Destekli) - (160 saat)
 
 * __Temel Kavramlar__
   * Programlama Dillerinin Tarihsel Gelişimi
